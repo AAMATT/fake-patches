@@ -42,4 +42,4 @@ tasks {
     publish {
         dependsOn("generatePatchesList")
     }
-}
+} 
